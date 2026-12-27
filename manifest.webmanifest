@@ -1,0 +1,10 @@
+{
+  "name": "Knowledge Quest",
+  "short_name": "Knowledge Quest",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c0f18",
+  "theme_color": "#10131d",
+  "description": "Personal learning RPG and daily study tracker",
+  "icons": []
+}
